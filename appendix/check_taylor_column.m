@@ -88,7 +88,7 @@ for a = 1:numel(hbs)
 end
 fclose(fid);
 
-%% Figure (response letter)
+%% Figure (paper, Appendix A)
 fig = figure('Units', 'centimeters', 'Position', [2 2 24 9]);
 tl = tiledlayout(1, 2, 'TileSpacing', 'compact', 'Padding', 'compact');
 lab = {'(a) CO_2 column', '(b) CH_4 column'};

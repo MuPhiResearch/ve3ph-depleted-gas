@@ -26,7 +26,7 @@ mrstModule add co2lab-common jutul ad-core ad-props
 tic();
 
 %% --- Run control ---
-run_compositional = false;   % true: run compositional sim from scratch
+run_compositional = false;   % true: write JutulDarcy input (run it in Julia, see README)
 resultsDir = fullfile(scriptDir, 'results');
 figuresDir = fullfile(scriptDir, 'figures');
 
